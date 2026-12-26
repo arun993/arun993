@@ -1,5 +1,5 @@
 ## 👨‍💻 About Me :)
-- 🌱 Learning: **Blockchain**, **AI**, **Web3** , **Scripting**
+- 🌱 Learning: **Software_Development** ,**AI**, **Web3** , **Scripting**
 - 🚀 Interests: **Open Source**, **Node Setup**, **Research** , **Programing** , **Gaming**
 
 <div align="center">
